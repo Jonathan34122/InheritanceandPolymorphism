@@ -13,7 +13,12 @@ private:
 
 public:
 
+	// Constructor
+
 	Circle(double x, double y, double r, string n = "Circle");
+
+	// Overriden func
+
 	void calculateArea() override;
 
 	// Getter
