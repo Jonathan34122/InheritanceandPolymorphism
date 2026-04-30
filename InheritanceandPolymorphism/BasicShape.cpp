@@ -1,9 +1,12 @@
 #include "BasicShape.h"
 
+// Constructor
 
 BasicShape::BasicShape() : area(0.0), name(""){
 
 }
+
+// Getters
 
 double BasicShape::getArea() const {
 	return area;
@@ -12,6 +15,8 @@ double BasicShape::getArea() const {
 string BasicShape::getName() const {
 	return name;
 }
+
+// Setters
 
 void BasicShape::setArea(double area) {
 	this->area = area;
